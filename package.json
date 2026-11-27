@@ -1,0 +1,34 @@
+{
+  "name": "phone-pc-relay",
+  "version": "0.1.2",
+  "private": false,
+  "type": "module",
+  "description": "手机 ↔ 电脑 文件中转站 · 用一个 GitHub 私有仓库当中转，电脑关机也能传（以 commit 为单位，两端永不改同一个文件，天然无冲突）",
+  "bin": {
+    "relay": "./bin/relay.js"
+  },
+  "scripts": {
+    "test": "node tests/run.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "SuYouRyo",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SuYouRyo/phone-pc-relay-public.git"
+  },
+  "homepage": "https://github.com/SuYouRyo/phone-pc-relay-public",
+  "bugs": {
+    "url": "https://github.com/SuYouRyo/phone-pc-relay-public/issues"
+  },
+  "keywords": [
+    "android",
+    "file-transfer",
+    "relay",
+    "git",
+    "dsha",
+    "phone-to-pc"
+  ]
+}
